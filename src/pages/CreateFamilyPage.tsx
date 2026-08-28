@@ -47,7 +47,7 @@ export default function CreateFamilyPage() {
         created_by: user.id,
       });
       if (!family) { toast.error('Failed to create family. Please try again.'); return; }
-      await joinFamily(family.id, user.id, 'admin');
+      // joinFamily is handled atomically inside createFamily (RPC), so just refresh
       await refreshFamily();
       toast.success(`${name} family created successfully!`);
       navigate('/dashboard');

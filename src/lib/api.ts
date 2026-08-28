@@ -6,14 +6,24 @@ import type {
 } from '@/types/types';
 
 // ── Families ──────────────────────────────────────────────
+/**
+ * Atomically creates a family and joins the caller as admin
+ * using a SECURITY DEFINER RPC to avoid the RLS circular-dependency
+ * that occurs when INSERT + SELECT membership check happen separately.
+ */
 export async function createFamily(data: {
   name: string; description?: string; photo_url?: string;
   location?: string; founder_name?: string; created_by: string;
 }): Promise<Family | null> {
-  const { data: family, error } = await supabase
-    .from('families').insert(data).select().maybeSingle();
+  const { data: family, error } = await supabase.rpc('create_family_and_join', {
+    p_name: data.name,
+    p_description: data.description ?? null,
+    p_photo_url: data.photo_url ?? null,
+    p_location: data.location ?? null,
+    p_founder_name: data.founder_name ?? null,
+  });
   if (error) { console.error('createFamily error:', error); return null; }
-  return family;
+  return family as Family;
 }
 
 export async function joinFamily(family_id: string, user_id: string, role: 'admin' | 'member' = 'member') {
