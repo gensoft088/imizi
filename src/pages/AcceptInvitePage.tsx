@@ -44,7 +44,7 @@ export default function AcceptInvitePage() {
   };
 
   return (
-    <div className="min-h-screen parchment-bg flex items-center justify-center p-4">
+    <div className="min-h-screen atlas-bg flex items-center justify-center p-4">
       <div className="w-full max-w-md">
         {/* Logo */}
         <div className="text-center mb-8">

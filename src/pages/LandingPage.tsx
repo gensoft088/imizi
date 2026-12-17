@@ -52,16 +52,16 @@ export default function LandingPage() {
         </div>
         <div className="relative max-w-4xl mx-auto text-center">
           <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-medium mb-6 border"
-            style={{ background: 'rgba(255,255,255,0.1)', color: 'hsl(45,50%,82%)', borderColor: 'rgba(255,255,255,0.15)' }}>
-            <Star className="w-4 h-4" style={{ color: 'hsl(28,57%,65%)' }} />
+            style={{ background: 'rgba(255,255,255,0.1)', color: 'hsl(var(--muted-foreground))', borderColor: 'rgba(255,255,255,0.15)' }}>
+            <Star className="w-4 h-4" style={{ color: 'hsl(var(--primary))' }} />
             Your Private Family Heritage Platform
           </div>
           <h1 className="text-4xl md:text-6xl font-heading font-bold text-white leading-tight mb-6">
             Preserve Your Roots.
-            <br /><span style={{ color: 'hsl(28,57%,65%)' }}>Connect Your Family.</span>
+            <br /><span style={{ color: 'hsl(var(--primary))' }}>Connect Your Family.</span>
             <br />Remember Your Story.
           </h1>
-          <p className="text-lg md:text-xl mb-10 max-w-2xl mx-auto" style={{ color: 'hsl(45,40%,78%)' }}>
+          <p className="text-lg md:text-xl mb-10 max-w-2xl mx-auto" style={{ color: 'hsl(var(--muted-foreground))' }}>
             IMIZI is a private, secure family management platform where every family gets their own dedicated space to store histories, visualize relationships, and share memories across generations.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
@@ -83,11 +83,11 @@ export default function LandingPage() {
                   {['Jean', 'Marie'].map(name => (
                     <div key={name} className="flex flex-col items-center gap-2">
                       <div className="w-14 h-14 rounded-full flex items-center justify-center text-xl font-bold"
-                        style={{ background: 'hsl(28,57%,47%)', color: 'white' }}>
+                        style={{ background: 'hsl(var(--primary))', color: 'hsl(var(--primary-foreground))' }}>
                         {name[0]}
                       </div>
                       <span className="text-sm text-white font-medium">{name}</span>
-                      <span className="text-xs px-2 py-0.5 rounded-full" style={{ background: 'rgba(255,255,255,0.15)', color: 'hsl(45,50%,80%)' }}>Gen 1</span>
+                      <span className="text-xs px-2 py-0.5 rounded-full" style={{ background: 'rgba(255,255,255,0.15)', color: 'hsl(var(--muted-foreground))' }}>Gen 1</span>
                     </div>
                   ))}
                 </div>
@@ -97,11 +97,11 @@ export default function LandingPage() {
                   {['Patrick', 'Alice', 'Eric'].map((name, i) => (
                     <div key={name} className="flex flex-col items-center gap-2">
                       <div className="w-12 h-12 rounded-full flex items-center justify-center text-lg font-bold"
-                        style={{ background: i === 0 ? 'hsl(30,47%,40%)' : 'rgba(255,255,255,0.2)', color: 'white' }}>
+                        style={{ background: i === 0 ? 'hsl(var(--secondary))' : 'rgba(255,255,255,0.2)', color: 'white' }}>
                         {name[0]}
                       </div>
                       <span className="text-sm text-white">{name}</span>
-                      <span className="text-xs px-2 py-0.5 rounded-full" style={{ background: 'rgba(255,255,255,0.1)', color: 'hsl(45,50%,75%)' }}>Gen 2</span>
+                      <span className="text-xs px-2 py-0.5 rounded-full" style={{ background: 'rgba(255,255,255,0.1)', color: 'hsl(var(--muted-foreground))' }}>Gen 2</span>
                     </div>
                   ))}
                 </div>
@@ -115,7 +115,7 @@ export default function LandingPage() {
                         {name[0]}
                       </div>
                       <span className="text-xs text-white">{name}</span>
-                      <span className="text-xs px-2 py-0.5 rounded-full" style={{ background: 'rgba(255,255,255,0.08)', color: 'hsl(45,50%,70%)' }}>Gen 3</span>
+                      <span className="text-xs px-2 py-0.5 rounded-full" style={{ background: 'rgba(255,255,255,0.08)', color: 'hsl(var(--muted-foreground))' }}>Gen 3</span>
                     </div>
                   ))}
                 </div>
@@ -209,7 +209,7 @@ export default function LandingPage() {
           <h2 className="text-3xl md:text-4xl font-heading font-bold text-white mb-4">
             Start Preserving Your Family Story Today
           </h2>
-          <p className="text-lg mb-10" style={{ color: 'hsl(45,40%,78%)' }}>
+          <p className="text-lg mb-10" style={{ color: 'hsl(var(--muted-foreground))' }}>
             Join families who use IMIZI to connect generations and keep their heritage alive.
           </p>
           <Button size="lg" className="h-14 px-10 text-lg gap-2" asChild>
