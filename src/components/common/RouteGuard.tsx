@@ -36,7 +36,7 @@ export function RouteGuard({ children }: RouteGuardProps) {
     const isPublic = matchPublicRoute(location.pathname, PUBLIC_ROUTES);
 
     if (!user && !isPublic) {
-      navigate('/login', { state: { from: location.pathname }, replace: true });
+      navigate('/auth', { state: { from: location.pathname }, replace: true });
     }
   }, [user, loading, location.pathname, navigate]);
 
