@@ -71,7 +71,7 @@ export default function AuthPage() {
         </div>
         <div className="relative z-10 flex flex-col justify-between p-12 w-full">
           <div className="flex items-center gap-3">
-            <div className="w-10 h-10 rounded-lg flex items-center justify-center" style={{ background: 'hsl(28,57%,47%)' }}>
+            <div className="w-10 h-10 rounded-lg flex items-center justify-center" style={{ background: 'hsl(var(--primary))' }}>
               <TreePine className="w-6 h-6 text-white" />
             </div>
             <span className="text-2xl font-heading font-bold text-white">IMIZI</span>
@@ -83,7 +83,7 @@ export default function AuthPage() {
                 <br />Connect Your Family.
                 <br />Remember Your Story.
               </h1>
-              <p className="text-lg opacity-80" style={{ color: 'hsl(45,50%,80%)' }}>
+              <p className="text-lg opacity-80" style={{ color: 'hsl(var(--muted-foreground))' }}>
                 A private, secure space for your family's history, relationships, and memories.
               </p>
             </div>
@@ -94,9 +94,9 @@ export default function AuthPage() {
                 { icon: Lock, label: 'Private & Secure', value: '100%' },
               ].map(({ icon: Icon, label, value }) => (
                 <div key={label} className="text-center p-4 rounded-lg" style={{ background: 'rgba(255,255,255,0.1)' }}>
-                  <Icon className="w-6 h-6 mx-auto mb-2 opacity-80" style={{ color: 'hsl(28,57%,65%)' }} />
+                  <Icon className="w-6 h-6 mx-auto mb-2 opacity-80" style={{ color: 'hsl(var(--primary))' }} />
                   <div className="text-xl font-bold text-white">{value}</div>
-                  <div className="text-xs opacity-70" style={{ color: 'hsl(45,50%,80%)' }}>{label}</div>
+                  <div className="text-xs opacity-70" style={{ color: 'hsl(var(--muted-foreground))' }}>{label}</div>
                 </div>
               ))}
             </div>

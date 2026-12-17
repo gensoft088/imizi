@@ -1,4 +1,4 @@
-# Welcome to Your Miaoda Project
+# IMIZI — Family Management & Genealogy
 
 ## Project Info
 
